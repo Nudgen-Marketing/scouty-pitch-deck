@@ -30,6 +30,7 @@ class Deck(HTMLParser):
 
 for name, lang, count, labels in (
     ('scouty-pitch-deck.html', 'en', 8, ()),
+    ('scouty-pitch-deck-zh-Hant.html', 'zh-Hant', 8, ('預計衡量的指標',)),
     ('scouty-pitch-deck-vi.html', 'vi', 10, ('minh họa', 'đề xuất')),
 ):
     text = (ROOT / name).read_text(encoding='utf-8')
@@ -63,5 +64,11 @@ assert workflow.count("github.ref == 'refs/heads/main' && github.event_name != '
 assert 'contents: read' in workflow and 'pages: write' in workflow and 'id-token: write' in workflow
 assert 'scripts/check-deck.py' in workflow and 'scripts/build-site.py' in workflow
 assert 'actions/upload-artifact@' in workflow and 'actions/deploy-pages@' in workflow
-assert workflow.count("'scouty-pitch-deck*.html'") == 2, 'Both languages must trigger CI'
-print('PASS: bilingual workflow triggers and deployment guards')
+assert workflow.count("'scouty-pitch-deck*.html'") == 2, 'All deck editions must trigger CI'
+print('PASS: multilingual workflow triggers and deployment guards')
+
+bilingual = (ROOT / 'scouty-pitch-deck-zh-Hant.html').read_text()
+assert 'id="language-toggle"' in bilingual
+assert 'data-en=' in bilingual and 'data-zh=' in bilingual
+assert 'localStorage' not in bilingual, 'Each fresh visit must default to Traditional Chinese'
+print('PASS: Traditional Chinese default and bilingual controls')

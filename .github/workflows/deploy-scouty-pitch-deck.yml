@@ -17,9 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate English and Vietnamese presentations
+      - name: Validate English, Vietnamese and Chinese-English presentations
         run: python3 scripts/check-deck.py
-      - name: Package bilingual static site
+      - name: Package all presentation editions
         run: python3 scripts/build-site.py
       - name: Upload preview
         uses: actions/upload-artifact@v4

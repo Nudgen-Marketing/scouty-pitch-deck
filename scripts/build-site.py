@@ -8,8 +8,8 @@ if SITE.exists():
     shutil.rmtree(SITE)
 SITE.mkdir()
 shutil.copyfile(ROOT / 'scouty-pitch-deck.html', SITE / 'index.html')
-for name in ('scouty-pitch-deck.html', 'scouty-pitch-deck-vi.html'):
+for name in ('scouty-pitch-deck.html', 'scouty-pitch-deck-vi.html', 'scouty-pitch-deck-zh-Hant.html'):
     shutil.copyfile(ROOT / name, SITE / name)
 shutil.copytree(ROOT / 'assets', SITE / 'assets')
 (SITE / '.nojekyll').touch()
-print('Packaged English index.html, both language decks, assets/ and .nojekyll')
+print('Packaged English index.html, all three deck editions, assets/ and .nojekyll')
