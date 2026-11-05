@@ -30,11 +30,12 @@ class Deck(HTMLParser):
 
 for name, lang, count, labels in (
     ('scouty-pitch-deck.html', 'en', 8, ()),
-    ('scouty-pitch-deck-zh-Hant.html', 'zh-Hant', 8, ('預計衡量的指標',)),
-    ('scouty-pitch-deck-vi.html', 'vi', 10, ('minh họa', 'đề xuất')),
+    ('scouty-pitch-deck-zh-Hant.html', 'zh-Hant', 8, ()),
+    ('scouty-pitch-deck-vi.html', 'vi', 8, ()),
+    ('scouty-pitch-deck-ja.html', 'ja', 8, ()),
 ):
     text = (ROOT / name).read_text(encoding='utf-8')
-    for removed in ('DEMO DAY / OCTOBER 2026', 'Product source: scouty.to · 8 Oct 2026', 'No sales team needed. You approve the first email.'):
+    for removed in ('DEMO DAY / OCTOBER 2026', 'Product source: scouty.to · 8 Oct 2026', 'No sales team needed. You approve the first email.', 'Next step: agree one use case per partner and measure repeat value.', 'Help Australian SMEs', 'Time back', 'Seeking Australian SME pilots and introductions.', 'Built for small teams. Relevant to Australian SMEs.'):
         assert removed not in text, f'Unexpected removed copy: {removed}'
     d = Deck()
     d.feed(text)
@@ -53,6 +54,8 @@ for name, lang, count, labels in (
             assert (ROOT / ref).is_file(), f'Missing local asset: {ref}'
     assert d.images and all(img.get('alt') for img in d.images)
     assert all(img['src'].startswith('data:') for img in d.images), 'Deck must embed images'
+    for required_copy in ('Find new customers 24/7', 'Help SMEs', 'https://atd.ueh.edu.vn/', 'https://www.technicairglobal.com/'):
+        assert required_copy in text, f'Missing shared content in {name}: {required_copy}'
     assert 'mermail' not in text.lower(), 'Unexpected reference-deck content'
     for required in ('prefers-reduced-motion', '@media print', 'touchstart', 'touchend', 'ArrowRight', 'Home:', 'End:', 'aria-live'):
         assert required in text, f'Missing behavior or evidence label: {required}'
@@ -67,8 +70,9 @@ assert 'actions/upload-artifact@' in workflow and 'actions/deploy-pages@' in wor
 assert workflow.count("'scouty-pitch-deck*.html'") == 2, 'All deck editions must trigger CI'
 print('PASS: multilingual workflow triggers and deployment guards')
 
-bilingual = (ROOT / 'scouty-pitch-deck-zh-Hant.html').read_text()
-assert 'id="language-toggle"' in bilingual
-assert 'data-en=' in bilingual and 'data-zh=' in bilingual
-assert 'localStorage' not in bilingual, 'Each fresh visit must default to Traditional Chinese'
-print('PASS: Traditional Chinese default and bilingual controls')
+for suffix, attribute in (('zh-Hant', 'zh'), ('vi', 'vi'), ('ja', 'ja')):
+    bilingual = (ROOT / f'scouty-pitch-deck-{suffix}.html').read_text()
+    assert 'id="language-toggle"' in bilingual
+    assert 'data-en=' in bilingual and f'data-{attribute}=' in bilingual
+    assert 'localStorage' not in bilingual, 'Each fresh visit must default to its local language'
+    print(f'PASS: {suffix} default and bilingual controls')

@@ -1,30 +1,34 @@
-# Kịch bản thuyết trình tiếng Việt trong 5 phút
+# Ghi chú thuyết trình Scouty
 
-Dùng cùng `scouty-pitch-deck-vi.html`. Mười trang, tổng thời lượng 300 giây. Khi trình bày, nói rõ đâu là ví dụ minh họa và đâu là thử nghiệm đề xuất. Bản này mặc định mở bằng tiếng Việt. Nút **English / Tiếng Việt** ở góc trên bên phải đổi ngôn ngữ cho cả mười trang và giữ nguyên trang đang trình bày. Tải lại sẽ trở về tiếng Việt; bản in dùng ngôn ngữ đang chọn và ẩn nút chuyển. Bản dịch tiếng Anh giữ nguyên nội dung và các giới hạn bằng chứng trong `evidence.md`.
+Đối tượng hiện tại: doanh nghiệp nhỏ và vừa ở nhiều thị trường. Ghi chú riêng về khán giả Úc bên dưới là lịch sử; chỉ số liệu lương vẫn là tham khảo tại Úc.
 
-| Trang | Thời lượng | Lời dẫn gợi ý |
-| --- | --- | --- |
-| 1 · Mở đầu | 20 giây | Scouty giúp chủ doanh nghiệp và đội ngũ B2B nhỏ tìm khách hàng tiềm năng, viết email cá nhân hóa và tiến tới cuộc hẹn với người có nhu cầu. Điểm bắt đầu chỉ là website của doanh nghiệp. |
-| 2 · Vấn đề | 30 giây | Hiểu rõ sản phẩm không có nghĩa là biết ai sẽ mua. Khi chưa có đội ngũ tìm khách riêng, chủ doanh nghiệp phải tự nghiên cứu, tìm người liên hệ, viết email, theo dõi phản hồi và đặt lịch. Đây là bài toán Scouty hướng tới, chưa phải kết luận từ một nghiên cứu khách hàng định lượng. |
-| 3 · Khách hàng | 25 giây | Nhóm khách hàng ban đầu là chủ doanh nghiệp và đội ngũ nhỏ bán cho doanh nghiệp, chưa có người chuyên tìm kiếm khách hàng. Họ có sản phẩm và website, nhưng có thể chưa có danh sách khách tiềm năng hay quy trình tiếp cận có thể lặp lại. |
-| 4 · Giải pháp | 30 giây | Scouty kết nối ba việc: tìm khách phù hợp, mở đầu cuộc trao đổi đúng nhu cầu và đưa sự quan tâm tới cuộc hẹn. Người dùng xem lại và duyệt email đầu tiên trước khi gửi. Công cụ hỗ trợ người bán, không hứa hẹn tự động tạo ra doanh số. |
-| 5 · Quy trình | 40 giây | Scouty tìm hiểu doanh nghiệp, phân tích đối thủ và gợi ý chiến dịch. Bạn chọn nhóm khách hàng, khám phá công ty phù hợp và thêm người ra quyết định. Sau đó, Scouty hỗ trợ soạn email cá nhân hóa, theo dõi phản hồi và đặt lịch với người quan tâm qua lịch đã kết nối. Công việc được lưu trong một dự án để tiếp tục về sau. |
-| 6 · Minh họa | 40 giây | Đây là ví dụ giả định, không phải khách hàng hay kết quả thực tế. Linh cung cấp dịch vụ kế toán cho doanh nghiệp nhỏ, muốn liên hệ anh Hùng, giám đốc Công ty Minh An. Nhu cầu giả định là làm sổ sách gọn gàng và giảm việc hành chính. Email giới thiệu ngắn gọn dịch vụ, rồi hỏi anh Hùng có tiện trao đổi 15 phút vào tuần tới không. Người dùng xem lại và duyệt trước khi gửi. Có phản hồi chưa đồng nghĩa với có cuộc hẹn. |
-| 7 · Khác biệt | 25 giây | Scouty được định vị bằng quy trình liền mạch. Thông tin doanh nghiệp và chiến dịch được sử dụng xuyên suốt khi tiếp cận khách hàng. Chúng tôi chưa khẳng định tính năng độc quyền hay lợi thế cạnh tranh đã được chứng minh. Cần thử nghiệm thực tế để biết trải nghiệm này mang lại giá trị đến đâu. |
-| 8 · Thử nghiệm | 35 giây | Kênh tiếp cận đầu tiên được đề xuất là cộng đồng chủ doanh nghiệp và các chương trình tăng tốc. Cần đo từ email được duyệt đến phản hồi quan tâm, cuộc hẹn và việc quay lại sử dụng. Gói thuê bao có hạn mức là giả thuyết trong bài thuyết trình này, không phải bảng giá đã công bố. |
-| 9 · Kiểm chứng | 30 giây | Website công khai mô tả khả năng nghiên cứu, tiếp cận, theo dõi phản hồi và đặt lịch. Bài thuyết trình không đưa ra số liệu người dùng hay doanh thu chưa được xác minh. Bước tiếp theo là kiểm chứng việc bắt đầu sử dụng, phản hồi từ người mua, cuộc hẹn, sử dụng lại và mức sẵn sàng chi trả. |
-| 10 · Kết nối | 25 giây | Chúng tôi mong được giới thiệu tới các đội ngũ B2B nhỏ sẵn sàng dùng thử, nhận hỗ trợ từ chương trình tăng tốc về tìm hiểu khách hàng và thiết kế thử nghiệm, cùng kết nối với nhà đầu tư giai đoạn đầu phù hợp. Hãy trải nghiệm Scouty tại scouty.to, bắt đầu bằng website và không cần tài khoản để khám phá. |
+Tám trang, khoảng ba phút. Bản tiếng Việt dùng cùng nội dung và bố cục với bản tiếng Anh và tiếng Hoa phồn thể. Nút **English / Tiếng Việt** đổi ngôn ngữ và giữ nguyên trang đang xem. Tải lại sẽ trở về tiếng Việt; bản in dùng ngôn ngữ đang chọn.
 
-## Câu hỏi cần chuẩn bị
+| Trang | Lời dẫn gợi ý |
+| --- | --- |
+| 1 · Giới thiệu | Tìm khách hàng mới 24/7 và hẹn gặp đúng khách hàng. Scouty là trợ lý kinh doanh AI cho doanh nghiệp nhỏ và vừa. Chúng tôi muốn giúp các đội ngũ nhỏ duy trì tìm kiếm khách hàng B2B, với quy trình thực tế dành cho doanh nghiệp nhỏ và vừa. |
+| 2 · Vấn đề | Phục vụ khách hiện tại thường khiến doanh nghiệp còn ít thời gian tìm khách mới. Khi chủ doanh nghiệp hoặc đội ngũ nhỏ tự bán hàng, việc tìm hiểu khách, gửi email và theo dõi phản hồi đều lấy bớt thời gian phục vụ khách hiện tại. |
+| 3 · Chi phí tuyển dụng | Với ngân sách tuyển dụng có hạn, thêm một nhân viên kinh doanh là một khoản chi thường xuyên đáng kể. Jobs and Skills Australia công bố thu nhập trung vị của nhân viên kinh doanh toàn thời gian là A$1.692 mỗi tuần, dựa trên dữ liệu ABS tháng 5/2025. Quy đổi theo tỷ giá 0,7014 USD/AUD ngày 5/11/2026, mức lương năm tương đương khoảng US$61.712 và được làm tròn thành US$60.000 trên slide, chưa phải toàn bộ chi phí tuyển dụng. Doanh nghiệp vẫn cần khách mới trước khi sẵn sàng gánh thêm một mức lương. |
+| 4 · Khách hàng | Nhóm khách ban đầu là doanh nghiệp dịch vụ nhỏ và vừa, có dịch vụ rõ ràng, khách trả phí và khách B2B tiếp cận qua tư vấn, báo giá. Chủ doanh nghiệp và đội ngũ nhỏ vừa phục vụ khách hiện tại, vừa phụ trách bán hàng, nên khó dành thời gian đều đặn để tìm khách mới. Bài thuyết trình này tìm đối tác dùng thử trong dịch vụ kỹ thuật và đào tạo doanh nghiệp ở nhiều thị trường. Đây là hướng kiểm chứng được đề xuất, chưa phải bằng chứng về khách hàng tại một quốc gia cụ thể. |
+| 5 · Scouty | Scouty dựa trên sản phẩm, dịch vụ và kiến thức doanh nghiệp để viết email phù hợp. Website cung cấp thông tin ban đầu cho Scouty. Công cụ hỗ trợ tìm khách phù hợp, soạn nội dung để người dùng duyệt và sắp xếp trao đổi với người quan tâm. Doanh nghiệp vẫn kiểm soát quy trình và chốt hợp đồng. Đây là hỗ trợ một nhóm công việc cụ thể, không phải tuyên bố thay thế toàn bộ vai trò của một nhân viên. |
+| 6 · Tiến triển ban đầu | Sau một tuần phát triển, Scouty có hai đối tác B2B: [ATD tại UEH](https://atd.ueh.edu.vn/) và [TechnicAir Singapore Services](https://www.technicairglobal.com/). Đây là các mối quan hệ do nhà sáng lập cung cấp thông tin. Chưa khẳng định có kết quả thử nghiệm đã hoàn tất. |
+| 7 · Mô hình | Theo mô tả của chủ sản phẩm, gói gồm email tiếp nối để duy trì trao đổi, theo dõi phản hồi, tự động CC để cả nhóm nắm tiến độ và soạn email dựa trên thông tin doanh nghiệp. Bắt đầu với $30 cho 1.000 email, kèm email tiếp nối. Cần thêm thì trả thêm theo mức sử dụng. Giá trị hướng tới là duy trì tìm khách mà chưa phải cam kết thêm một mức lương. Không hứa hẹn số cuộc hẹn cụ thể. Cần làm rõ loại tiền, đơn vị tính phí và cách tính email theo dõi trước khi trình bày điều khoản giá chi tiết. |
+| 8 · Cùng kết nối | Giúp doanh nghiệp nhỏ và vừa tìm khách hàng mới. Chúng tôi mong được kết nối với doanh nghiệp nhỏ và vừa và nhận góp ý về cách đánh giá hiệu quả. Tìm khách hàng mới 24/7 thể hiện mục tiêu liên tục tìm khách và giữ liên lạc để chủ doanh nghiệp tập trung kinh doanh. Trong thử nghiệm, cần đánh giá tính liên tục của quy trình, khả năng tạo ra các cuộc hẹn tìm hiểu nhu cầu với khách hàng tiềm năng phù hợp, đồng thời giải thích rằng khách hàng có thể bắt đầu với ít email và tăng thêm khi cần theo mô hình trả phí theo mức sử dụng. Đây là các phép đo được đề xuất, chưa phải kết quả đã đạt được. |
 
-**Scouty khác gì các công cụ bán hàng hiện có?** Giả thuyết là thông tin xuyên suốt và quy trình có hướng dẫn sẽ giảm công việc phối hợp cho chủ doanh nghiệp. Cần bằng chứng từ nhóm dùng thử để đo được khác biệt.
+## Giới hạn bằng chứng
 
-**Đã có kết quả kinh doanh nào?** Bài thuyết trình này chưa cung cấp số liệu khách hàng đã xác minh. Chỉ bổ sung khi có bằng chứng, thời điểm đo và định nghĩa rõ nhóm khách hàng.
+Giữ hai quan hệ đối tác ở nước ngoài như tín hiệu ban đầu; không suy diễn thành kết quả thử nghiệm đã hoàn tất hay thành công tại các thị trường khác.
 
-**Scouty thu phí thế nào?** Mô hình giá và hiệu quả kinh tế được trình bày dưới dạng giả thuyết của bản deck gốc. Nội dung này không thay thế bảng giá sản phẩm hiện hành. Cần xác minh riêng trước khi dùng làm báo giá.
+Giữ nguyên mức $30; loại tiền chưa được xác nhận, không đổi thành A$30. Mức thu nhập tham khảo là số liệu trung vị quy đổi theo năm, không phải báo giá tuyển người mới hoặc bằng chứng Scouty thay thế toàn bộ một nhân viên. Chưa có tên và thông tin năng lực của đội ngũ. Sự kiện và thời lượng trình bày chưa được xác nhận. Bản dịch này không khẳng định điều kiện tham gia hay tiêu chí của bất kỳ chương trình Việt Nam nào.
 
-**Scouty có đảm bảo cuộc hẹn không?** Không. Việc đặt lịch phụ thuộc vào phản hồi quan tâm, lịch trống và cấu hình dự án. Khả năng của sản phẩm khác với tỷ lệ chuyển đổi thực tế.
+## Điều hướng
 
-Ghi chú trình bày: tiêu đề nằm phía trên, nội dung chia thành các khối rõ ràng. Bố cục mới không thay đổi thứ tự nội dung hay thời lượng nói.
+Nhấp nội dung hoặc cuộn xuống để sang trang, cuộn lên để quay lại. Có thể dùng phím mũi tên, Page Up/Down, Space/Shift+Space, Home/End hoặc vuốt ngang. Liên kết và thao tác chọn chữ vẫn hoạt động bình thường. Dừng ngắn giữa các lần cuộn để chuyển tiếp.
 
-Điều hướng: nhấp vào nội dung hoặc cuộn xuống để sang trang; cuộn lên để quay lại. Có thể dùng phím mũi tên, Page Up/Down, Space/Shift+Space, Home/End hoặc vuốt ngang. Liên kết và thao tác chọn văn bản vẫn hoạt động bình thường. Dừng cuộn một nhịp trước khi chuyển trang tiếp theo.
+
+<!-- Presentation setup: search and sharing -->
+Liên kết chính mở bằng tiếng Anh. URL tiếng Việt luôn mở bằng tiếng Việt; nút chuyển đổi English giữ nguyên trang trình chiếu. Ảnh xem trước khi chia sẻ dùng ngôn ngữ của URL.
+
+Presentation update: Removed the small closing captions below the hiring-budget and pay-as-you-go slides in every language version. These points can be covered verbally.
+
+Khung giá hiển thị rõ “$30 / 1,000 email”.

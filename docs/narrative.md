@@ -1,3 +1,13 @@
+# Country-neutral audience — 5 November 2026
+
+The deck is intended for SMEs across markets, including China, Taiwan and Singapore. Audience headings and metadata no longer target Australia. The Australian salary figure remains an explicitly labeled reference benchmark, not a local wage claim for other markets. This supersedes the audience positioning recorded below.
+
+# Shared language editions — 5 November 2026
+
+All three editions now follow the same eight-slide narrative. The Vietnamese edition replaces the earlier ten-slide presentation with a translation of the current English deck; it retains the Australian salary benchmark and pilot context. Vietnamese and Traditional Chinese each include an English toggle.
+
+Shared edits: partner websites linked on slide 6; the partner next-step caption removed; the closing headline uses “Help SMEs”; the first closing card uses “Auto GTM 24/7” with the prospecting and follow-up description. The Australian pilot footer and opening small-team caption are removed. Speaker notes retain the evidence limits.
+
 # Current version: Australian SME pitch
 
 Updated 27 October 2026. The user is pitching to an Australian crowd. Preserve the eight-slide problem → hiring commitment → customer → solution → evidence → usage pricing → ask sequence. Localise the customer framing and pilot ask to Australian service SMEs. This is proposed local validation, not a claim of Australian traction or a confirmed company-wide market pivot.
@@ -19,7 +29,7 @@ Updated 11 October 2026. Audience: Vietnam entrepreneurship program. Owner-appro
 5. A practical, controlled workflow: website context, buyer research, approved outreach and interested conversations.
 6. Two reported partners after one week; propose one use case per partner as the next step.
 7. $30 for 1,000 emails with follow-ups, with pay-as-you-go for more activity.
-8. Ask for SME pilot introductions and evaluation support; measure time, conversations, repeat paid usage and cost to serve.
+8. Ask for SME pilot introductions and evaluation support; evaluate prospecting continuity and discovery meetings with suitable prospects, and explain how customers can start small and add outreach as needed.
 
 Initial geography: Vietnam and Southeast Asia. First segments to test: technical services and corporate training. The partner relationships provide learning access, not proof of segment fit.
 

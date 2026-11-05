@@ -1,3 +1,11 @@
+# USD salary display — 5 November 2026
+
+The slide now shows US$60K/year as a rounded presentation figure, retaining the Australian wage benchmark. A$1,692 × 52 = A$87,984; at 0.7014 USD/AUD this is US$61,711.98, rounded to the nearest US$10K for the displayed US$60K, as requested by the owner. FX reference: [Investing.com AUD/USD historical data](https://ca.investing.com/currencies/aud-usd-historical-data), 5 November 2026. This is a currency conversion, not a US or global salary estimate, and excludes additional employer costs. Current audience is SMEs across markets; older Australia-targeted audience notes below are historical.
+
+# Shared-edition update — 5 November 2026
+
+English, Vietnamese and Traditional Chinese now use the same eight-slide content and evidence. The owner requested “Auto GTM 24/7” as the closing card heading. Speaker notes describe this as a goal to evaluate, not verified uptime or an unconditional sending guarantee. Removal of slide captions does not establish measured customer outcomes. Older Vietnam-specific narrative and removed-framing notes below are historical.
+
 # Current Australian adaptation — 27 October 2026
 
 The user requested messaging for an Australian audience. The deck now seeks Australian SME pilots; it does not claim Australian customers or validation. Existing overseas partner evidence remains unchanged.

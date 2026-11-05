@@ -6,7 +6,7 @@ const fs=require('node:fs');
 const {pathToFileURL}=require('node:url');
 const root=path.resolve(__dirname,'..');
 const url=pathToFileURL(path.join(root,'scouty-pitch-deck-vi.html')).href;
-const sizes=[[1920,1080],[1440,900],[1280,720],[768,1024],[390,844],[375,667]];
+const sizes=[[1920,1080],[1440,900],[1280,720],[768,1024],[390,844],[375,667],[667,375]];
 (async()=>{
  const browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
  try {
@@ -14,21 +14,28 @@ const sizes=[[1920,1080],[1440,900],[1280,720],[768,1024],[390,844],[375,667]];
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(url+'#slide-4');
  assert.equal(await page.locator('html').getAttribute('lang'),'vi');
+ assert.equal(await page.locator('#language-toggle').getAttribute('role'),'switch');
+ assert.equal(await page.locator('#language-toggle').getAttribute('aria-checked'),'false');
+ assert.equal(await page.locator('#language-toggle .language-local').textContent(),'Tiếng Việt');
+ assert.equal(await page.locator('#language-toggle .language-english').textContent(),'English');
  await page.locator('#language-toggle').focus();
  await page.keyboard.press('Space');
  assert.equal(await page.locator('html').getAttribute('lang'),'en');
+ assert.equal(await page.locator('#language-toggle').getAttribute('aria-checked'),'true');
  assert.equal(await page.locator('.slide.active').getAttribute('id'),'slide-4');
  assert.equal(await page.locator('#prev').getAttribute('aria-label'),'Previous slide');
  await page.keyboard.press('ArrowRight');
- assert.equal(await page.locator('.counter').textContent(),'5 / 10');
+ assert.equal(await page.locator('.counter').textContent(),'5 / 8');
  await page.keyboard.press('ArrowLeft');
- assert.equal(await page.locator('.counter').textContent(),'4 / 10');
+ assert.equal(await page.locator('.counter').textContent(),'4 / 8');
  await page.keyboard.press('Enter');
  assert.equal(await page.locator('html').getAttribute('lang'),'vi');
  await page.locator('#language-toggle').click();
- assert.equal(await page.locator('#title-1').textContent(),'Find the right buyers.Start a conversation.');
- assert.equal(await page.locator('.cta').innerText(),'Try Scouty ↗');
- assert.equal(await page.locator('[data-en]').count(),94);
+ const english=await page.locator('.inner').allTextContents();
+ const original=await browser.newPage();
+ await original.goto(pathToFileURL(path.join(root,'scouty-pitch-deck.html')).href);
+ assert.deepEqual(english.map(x=>x.replace(/\s+/g,' ').trim()),(await original.locator('.inner').allTextContents()).map(x=>x.replace(/\s+/g,' ').trim()));
+ await original.close();
  await page.reload();
  assert.equal(await page.locator('html').getAttribute('lang'),'vi');
  for(const lang of ['vi','en']) {
@@ -37,7 +44,7 @@ const sizes=[[1920,1080],[1440,900],[1280,720],[768,1024],[390,844],[375,667]];
    await page.goto(url);
    await page.emulateMedia({reducedMotion:'reduce'});
    if(lang==='en')await page.locator('#language-toggle').click();
-   for(let i=1;i<=10;i++){
+   for(let i=1;i<=8;i++){
     await page.evaluate(n=>{location.hash='slide-'+n},i);
     await page.waitForTimeout(60);
     assert.equal(await page.locator('.slide:visible').count(),1);
@@ -54,16 +61,16 @@ const sizes=[[1920,1080],[1440,900],[1280,720],[768,1024],[390,844],[375,667]];
   await page.keyboard.press('Home');
   assert(await page.locator('#prev').isDisabled());
   await page.keyboard.press('ArrowRight');
-  assert.equal(await page.locator('.counter').textContent(),'2 / 10');
+  assert.equal(await page.locator('.counter').textContent(),'2 / 8');
   await page.keyboard.press('End');
   assert(await page.locator('#next').isDisabled());
   await page.locator('#prev').click();
-  assert.equal(await page.locator('.counter').textContent(),'9 / 10');
+  assert.equal(await page.locator('.counter').textContent(),'7 / 8');
   await page.evaluate(()=>{
    document.dispatchEvent(new TouchEvent('touchstart',{touches:[new Touch({identifier:1,target:document.body,clientX:300,clientY:180})]}));
    document.dispatchEvent(new TouchEvent('touchend',{changedTouches:[new Touch({identifier:1,target:document.body,clientX:80,clientY:190})]}));
   });
-  assert.equal(await page.locator('.counter').textContent(),'10 / 10');
+  assert.equal(await page.locator('.counter').textContent(),'8 / 8');
   await page.setViewportSize({width:1440,height:900});
   await page.keyboard.press('Home');
   fs.mkdirSync(path.join(root,'output'),{recursive:true});
@@ -76,10 +83,10 @@ const sizes=[[1920,1080],[1440,900],[1280,720],[768,1024],[390,844],[375,667]];
   }));
   assert.deepEqual(printOverflow,[],'Print content must fit each page');
   const pdf=await page.pdf({path:path.join(root,`output/scouty-vi-bilingual-${lang}.pdf`),preferCSSPageSize:true,printBackground:true});
-  assert.equal((pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)||[] ).length,10,'Ten printed pages');
+  assert.equal((pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)||[]).length,8,'Eight printed pages');
   await page.emulateMedia({media:'screen'});
   assert.deepEqual(errors,[]);
-  console.log(`PASS: ${lang}, ten slides, six viewports, navigation and ten-page PDF`);
+  console.log(`PASS: ${lang}, eight slides, seven viewports, navigation and eight-page PDF`);
  }
  } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

@@ -17,10 +17,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate English, Vietnamese and Chinese-English presentations
+      - name: Validate English, Vietnamese, Chinese and Japanese presentations
         run: python3 scripts/check-deck.py
       - name: Package all presentation editions
         run: python3 scripts/build-site.py
+      - name: Validate metadata, social images and packaged sitemap
+        run: |
+          python3 scripts/update-metadata.py --check
+          python3 scripts/check-seo.py
       - name: Upload preview
         uses: actions/upload-artifact@v4
         with:

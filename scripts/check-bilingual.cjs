@@ -14,9 +14,14 @@ const sizes=[[1920,1080],[1440,900],[1280,720],[768,1024],[390,844],[375,667],[6
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(url+'#slide-4');
  assert.equal(await page.locator('html').getAttribute('lang'),'zh-Hant');
+ assert.equal(await page.locator('#language-toggle').getAttribute('role'),'switch');
+ assert.equal(await page.locator('#language-toggle').getAttribute('aria-checked'),'false');
+ assert.equal(await page.locator('#language-toggle .language-local').textContent(),'繁體中文');
+ assert.equal(await page.locator('#language-toggle .language-english').textContent(),'English');
  await page.locator('#language-toggle').focus();
  await page.keyboard.press('Space');
  assert.equal(await page.locator('html').getAttribute('lang'),'en');
+ assert.equal(await page.locator('#language-toggle').getAttribute('aria-checked'),'true');
  assert.equal(await page.locator('.slide.active').getAttribute('id'),'slide-4');
  assert.equal(await page.locator('#prev').getAttribute('aria-label'),'Previous slide');
  await page.keyboard.press('ArrowRight');
