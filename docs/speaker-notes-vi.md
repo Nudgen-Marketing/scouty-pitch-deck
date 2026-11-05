@@ -1,6 +1,6 @@
 # Kịch bản thuyết trình tiếng Việt trong 5 phút
 
-Dùng cùng `scouty-pitch-deck-vi.html`. Mười trang, tổng thời lượng 300 giây. Khi trình bày, nói rõ đâu là ví dụ minh họa và đâu là thử nghiệm đề xuất. Nội dung bám theo bản tiếng Anh và các giới hạn bằng chứng trong `evidence.md`.
+Dùng cùng `scouty-pitch-deck-vi.html`. Mười trang, tổng thời lượng 300 giây. Khi trình bày, nói rõ đâu là ví dụ minh họa và đâu là thử nghiệm đề xuất. Bản này mặc định mở bằng tiếng Việt. Nút **English / Tiếng Việt** ở góc trên bên phải đổi ngôn ngữ cho cả mười trang và giữ nguyên trang đang trình bày. Tải lại sẽ trở về tiếng Việt; bản in dùng ngôn ngữ đang chọn và ẩn nút chuyển. Bản dịch tiếng Anh giữ nguyên nội dung và các giới hạn bằng chứng trong `evidence.md`.
 
 | Trang | Thời lượng | Lời dẫn gợi ý |
 | --- | --- | --- |
