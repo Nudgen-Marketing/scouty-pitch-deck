@@ -40,10 +40,10 @@ One person's limited working hours do not establish Scouty uptime, unattended op
 
 - Audience: entrepreneurship program in Vietnam.
 - Initial target: B2B service SMEs in Vietnam/Southeast Asia, then expand.
-- Two B2B partners after one week of development; no other traction supplied.
+- Four current B2B partners named by the owner as of 27 November 2026, described as "some of" the current partners; the earlier "one week of development" framing is retired. No other traction supplied.
 - Business model: **pay-as-you-go for email and related usage**, not workspace subscription. This supersedes the previous subscription hypothesis. Rates and billable-unit definitions remain unspecified; paid usage and billing implementation were not verified.
 
-The partners are [ATD at UEH](https://atd.ueh.edu.vn/) and [TechnicAir Singapore Services](https://www.technicairglobal.com/). Their sites establish organizational identities and service descriptions, not independent verification of Scouty relationships. No paid contracts, completed pilots, active usage, outcomes or endorsement quotes are claimed.
+The partners are [ATD at UEH](https://atd.ueh.edu.vn/), [TechnicAir Singapore Services](https://www.technicairglobal.com/), [World Coach Performance](https://www.worldcoach.me/) (executive leadership coaching) and [Ares Capital Advisory](https://www.arescapitaladvisory.com.au/) (business valuations and advisory). Their sites establish organizational identities and service descriptions, not independent verification of Scouty relationships. No paid contracts, completed pilots, active usage, outcomes or endorsement quotes are claimed.
 
 ## Hypotheses and gaps
 

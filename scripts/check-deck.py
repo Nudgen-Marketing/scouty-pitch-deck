@@ -35,7 +35,7 @@ for name, lang, count, labels in (
     ('scouty-pitch-deck-ja.html', 'ja', 8, ()),
 ):
     text = (ROOT / name).read_text(encoding='utf-8')
-    for removed in ('DEMO DAY / OCTOBER 2026', 'Product source: scouty.to · 8 Oct 2026', 'No sales team needed. You approve the first email.', 'Next step: agree one use case per partner and measure repeat value.', 'Help Australian SMEs', 'Time back', 'Seeking Australian SME pilots and introductions.', 'Built for small teams. Relevant to Australian SMEs.'):
+    for removed in ('DEMO DAY / OCTOBER 2026', 'Product source: scouty.to · 8 Oct 2026', 'No sales team needed. You approve the first email.', 'Next step: agree one use case per partner and measure repeat value.', 'Help Australian SMEs', 'Time back', 'Seeking Australian SME pilots and introductions.', 'Built for small teams. Relevant to Australian SMEs.', 'One week of development.'):
         assert removed not in text, f'Unexpected removed copy: {removed}'
     d = Deck()
     d.feed(text)
@@ -54,7 +54,7 @@ for name, lang, count, labels in (
             assert (ROOT / ref).is_file(), f'Missing local asset: {ref}'
     assert d.images and all(img.get('alt') for img in d.images)
     assert all(img['src'].startswith('data:') for img in d.images), 'Deck must embed images'
-    for required_copy in ('Find new customers 24/7', 'Help SMEs', 'https://atd.ueh.edu.vn/', 'https://www.technicairglobal.com/'):
+    for required_copy in ('Find new customers 24/7', 'Help SMEs', 'https://atd.ueh.edu.vn/', 'https://www.technicairglobal.com/', 'https://www.worldcoach.me/', 'https://www.arescapitaladvisory.com.au/'):
         assert required_copy in text, f'Missing shared content in {name}: {required_copy}'
     assert 'mermail' not in text.lower(), 'Unexpected reference-deck content'
     for required in ('prefers-reduced-motion', '@media print', 'touchstart', 'touchend', 'ArrowRight', 'Home:', 'End:', 'aria-live'):

@@ -53,7 +53,7 @@ The workflow grants read-only contents permission by default and Pages/id-token 
 
 ## Evidence
 
-The deck includes two owner-reported B2B partners after one week of development; it does not claim customer outcomes. The Australian salary benchmark is sourced; pay-as-you-go is owner-confirmed, with exact rates unspecified. See `docs/evidence.md` before adding private metrics, team claims or fundraising details.
+The deck shows four owner-reported current B2B partners; it does not claim customer outcomes. The Australian salary benchmark is sourced; pay-as-you-go is owner-confirmed, with exact rates unspecified. See `docs/evidence.md` before adding private metrics, team claims or fundraising details.
 
 Optional browser acceptance checks: with Playwright available on `NODE_PATH` (or locally installed), run `node scripts/check-browser.cjs`. Set `CHROME_PATH` to an existing Chrome executable if Playwright's browser is unavailable. This checks the English deck at seven viewport sizes and the Vietnamese deck at seven viewport sizes, controls, boundaries, disabled scrolling, minimum 18px text and simulated swipe events, then generates separate cover previews and PDFs in `output/`. Both PDFs contain eight landscape pages. No browser dependency is required by the structural CI checks.
 

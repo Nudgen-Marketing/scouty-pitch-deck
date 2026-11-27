@@ -27,7 +27,7 @@ Updated 11 October 2026. Audience: Vietnam entrepreneurship program. Owner-appro
 3. A dedicated hire is a major commitment: retain the sourced monthly salary benchmark.
 4. Focus on established service SMEs, testing technical services and corporate training in Vietnam before regional expansion.
 5. A practical, controlled workflow: website context, buyer research, approved outreach and interested conversations.
-6. Two reported partners after one week; propose one use case per partner as the next step.
+6. Some of the current owner-reported B2B partners (four shown); propose one use case per partner as the next step.
 7. $30 for 1,000 emails with follow-ups, with pay-as-you-go for more activity.
 8. Ask for SME pilot introductions and evaluation support; evaluate prospecting continuity and discovery meetings with suitable prospects, and explain how customers can start small and add outreach as needed.
 
