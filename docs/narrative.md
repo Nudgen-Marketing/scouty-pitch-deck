@@ -28,7 +28,7 @@ Updated 11 October 2026. Audience: Vietnam entrepreneurship program. Owner-appro
 4. Focus on established service SMEs, testing technical services and corporate training in Vietnam before regional expansion.
 5. A practical, controlled workflow: website context, buyer research, approved outreach and interested conversations.
 6. Some of the current owner-reported B2B partners (four shown); propose one use case per partner as the next step.
-7. $30 for 1,000 emails with follow-ups, with pay-as-you-go for more activity.
+7. $30 for 1,000 emails with follow-ups, with pay-as-you-go for more activity. Startups can also work with a Scouty engineer from US$300 per month to run marketing and sales, connect tools and automate recurring tasks.
 8. Ask for SME pilot introductions and evaluation support; evaluate prospecting continuity and discovery meetings with suitable prospects, and explain how customers can start small and add outreach as needed.
 
 Initial geography: Vietnam and Southeast Asia. First segments to test: technical services and corporate training. The partner relationships provide learning access, not proof of segment fit.

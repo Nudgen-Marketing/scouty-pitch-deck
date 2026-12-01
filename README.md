@@ -1,6 +1,6 @@
 # Scouty — SME pitch deck
 
-Eight-slide startup pitch for SMEs across markets. [Scouty](https://scouty.to/) supports prospecting for SMEs, with pilots proposed. The opening focuses on interrupted owner-led prospecting and the cost of a dedicated sales hire. The owner-approved offer is $30 for 1,000 emails with follow-ups, then pay as you go for more.
+Eight-slide startup pitch for SMEs across markets. [Scouty](https://scouty.to/) supports prospecting for SMEs, with pilots proposed. The opening focuses on interrupted owner-led prospecting and the cost of a dedicated sales hire. The owner-approved offer is $30 for 1,000 emails with follow-ups, then pay as you go for more. Startups can also work with a Scouty engineer from US$300 per month to run marketing and sales, connect tools and automate recurring tasks.
 
 All four editions share the same eight-slide narrative. The Vietnamese edition defaults to Vietnamese and includes an English toggle. The Traditional Chinese edition defaults to Traditional Chinese and includes the same English content.
 

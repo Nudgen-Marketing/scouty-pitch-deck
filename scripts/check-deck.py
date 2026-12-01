@@ -56,6 +56,9 @@ for name, lang, count, labels in (
     assert all(img['src'].startswith('data:') for img in d.images), 'Deck must embed images'
     for required_copy in ('Find new customers 24/7', 'Help SMEs', 'https://atd.ueh.edu.vn/', 'https://www.technicairglobal.com/', 'https://www.worldcoach.me/', 'https://www.arescapitaladvisory.com.au/'):
         assert required_copy in text, f'Missing shared content in {name}: {required_copy}'
+    pricing = re.search(r'<section[^>]+id="slide-7".*?</section>', text, re.S).group()
+    for offer in ('$30', '1,000 emails', 'From US$300 per month per startup', 'A Scouty engineer joins your team'):
+        assert offer in pricing, f'Missing pricing detail in {name}: {offer}'
     assert 'mermail' not in text.lower(), 'Unexpected reference-deck content'
     for required in ('prefers-reduced-motion', '@media print', 'touchstart', 'touchend', 'ArrowRight', 'Home:', 'End:', 'aria-live'):
         assert required in text, f'Missing behavior or evidence label: {required}'

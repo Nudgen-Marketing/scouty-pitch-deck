@@ -14,7 +14,7 @@ The user requested messaging for an Australian audience. The deck now seeks Aust
 
 [Jobs and Skills Australia — Sales Representatives, ANZSCO 6113](https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-anzsco/6113-sales-representatives), read 27 October 2026, reports median full-time earnings of A$1,692 per week. Source: ABS Survey of Employee Earnings and Hours, May 2025, customised report. Annualisation: 1,692 × 52 = A$87,984, rounded to A$88K. This is before-tax median pay for adult-rate, full-time non-managerial employees, not total employer cost or an entry-level salary quote. The ANZSCO series is no longer updated; do not describe this as a 2026 wage survey. Scouty supports prospecting, not every responsibility of an employee.
 
-Pricing remains the owner-supplied $30 / 1,000 emails offer. Currency is still unspecified; the Australian audience does not authorise converting it to AUD. No Australian program, rubric or fundraising terms were supplied.
+Email outreach uses the owner-supplied $30 / 1,000 emails offer. Currency is still unspecified; the Australian audience does not authorise converting it to AUD. No Australian program, rubric or fundraising terms were supplied.
 
 ## Historical evidence and unchanged claim boundaries
 
@@ -66,3 +66,5 @@ The owner confirmed the program is SME-focused. The current deck foregrounds lim
 ## Program research applied to slides
 
 See `pitch-research.md` for the supplied article, official VIC 2025 page and historical VIC 2024 criteria. The deck emphasizes affordable SME access, practical workflows and prospective outcome measurements. No current rubric compliance or ViGen integration is claimed. Partner-specific use cases and baseline time measurements remain future work.
+
+The owner supplied the B2B pricing screenshot on 1 December 2026. It quotes a starting price of US$300 per month per startup for a Scouty engineer who joins the client team to run marketing and sales and build custom integrations and automations. The US-dollar denomination applies to this service.
