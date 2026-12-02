@@ -10,4 +10,4 @@ The team roster, headshots and original bios come from the Mermail pitch deck. T
 
 ## Slide 9 · Let’s connect
 
-Use the closing remarks from the [English speaker notes](speaker-notes.md), then direct the audience to [scouty.to](https://scouty.to/) or the booking link.
+Use the closing remarks from the [English speaker notes](speaker-notes.md), then direct the audience to [scouty.to](https://scouty.to/).
