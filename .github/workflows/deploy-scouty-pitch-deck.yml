@@ -2,10 +2,10 @@ name: Validate and deploy Scouty pitch deck
 on:
   push:
     branches: [main]
-    paths: ['scouty-pitch-deck*.html', 'assets/**', 'scripts/**', '.github/workflows/deploy-scouty-pitch-deck.yml']
+    paths: ['scouty-pitch-deck*.html', 'wise-2026/**', 'assets/**', 'scripts/**', '.github/workflows/deploy-scouty-pitch-deck.yml']
   pull_request:
     branches: [main]
-    paths: ['scouty-pitch-deck*.html', 'assets/**', 'scripts/**', '.github/workflows/deploy-scouty-pitch-deck.yml']
+    paths: ['scouty-pitch-deck*.html', 'wise-2026/**', 'assets/**', 'scripts/**', '.github/workflows/deploy-scouty-pitch-deck.yml']
   workflow_dispatch:
 permissions:
   contents: read
