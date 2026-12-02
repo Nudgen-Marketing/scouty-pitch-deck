@@ -2,7 +2,7 @@
 
 Use the [English speaker notes](speaker-notes.md) for slides 1–7.
 
-## Slide 8 · About Us
+## Slide 8 · Meet the team
 
 Introduce Nathan Nguyen and Toan Nhu as the founding team. Mention their AI and data experience, then introduce Quang Nguyen from the advisory board and his work across capital raising, M&A and valuations.
 
